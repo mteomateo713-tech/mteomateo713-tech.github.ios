@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="complex.css">
+</head>
+<body>
+   <Div> <h1>COMPLEX CSS</h1> </div>
+    <p>welcome dear traveler of the basement</p>
+    <p class="pharograph">use a cclass tag to  make two tags separate</p>
+    <h3>your new house</h3>
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/066/455/189/small/empty-rusty-industrial-interior-photo.jpeg">
+    <p>congrats dear traveler YOU JUST GOT 100% EOUNG SKILLS to be me slav.. worker</p>
+    <div class="box">
+        use padding to determine what is the end of your text start or basycly tell css where he cant write use marning to locate ypur stuff ths is called box model 
+    </div>
+    <p>traveler css know do  Bsement mine in youll be</p>
+
+    
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      h1 {
+        color: brown;
+        font-size: 100px;
+       }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div>
+    <p> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ut natus ex, nostrum similique dolor nihil dolorem commodi quod sit, tenetur harum quaerat accusantium minima sed vel reprehenderit molestias ullam provident! </p>
+</div>
+    <h2 style="color: rgb(34, 19, 19);">YOU THO YOU COULD SCAPE FROM ME BASEMENT?</h2>
+<h3 style="color: rgb(255, 247, 247);">wel you do not cause im teching you css in an h3 or p tag put in the braketrs style color and what ever color cool rigth </h3>
+<h1>internal is done be  in up the head part write style and do comands there to add multyple porperties like szie and color</h1>
+<h4>now external css is similar on a css file so you have more options</h4>
+<p>use bacground color to well use bacgrond colors</p>
+<h1>may the travel ehlp you wizzard as if you se front famyly you can change front and use  border with border propety</h1>
+<button><a href="complex css.html"><h1> wise you are if you here click</h1></a></button>
+
+</body>
+</html>@import url('https://fonts.googleapis.com/css2?family=Eater&display=swap');
+ p { font-size: 30px;
+font-family:eater;}
+div {width :150%;
+max-width: 1000px;
+height: 60px;
+background-color: rgb(37, 51, 173);}
+.pharograph
+{color: aqua;
+border-color: antiquewhite;
+border-style: solid;
+font-family: Arial, Helvetica, sans-serif;}
+img
+{border-style:solid;}
+h3
+{color: rgb(243, 168, 214);
+font-family: 'Times New Roman', Times, serif;}
+ .box
+ {width: 100%;
+    max-width: 200px;
+    height: 200px; ;
+border: 4px solid rgb(187, 255, 0);
+background-color: aliceblue;
+padding-left: 60px;
+margin-left: 500px;}
+
+import url('https://fonts.googleapis.com/css2?family=Eater&display=swap');
+h4 {
+
+    color: brown;
+    font-size: 1;
+    background-color: aqua;
+}
+div {
+     width: 100%;
+     max-width: 400px;
+     height: 400px;
+     background-color: rgb(241, 206, 194);
+}
+h1
+  { font-size: 30px;
+font-family:eater;
+/*font*/
+font-weight: 49;
+/* border */
+border-width: 5px;
+border-style: dashed; 
+border-color: rgb(9, 92, 64);} 
+ button
+{color: aqua;
+  width:400px;
+  height: 200px;
+/*border*/
+border:4px solid brown ;}
+
+
+  
